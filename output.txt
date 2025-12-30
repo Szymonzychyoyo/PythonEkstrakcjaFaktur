@@ -1,0 +1,1 @@
+[{'zadanie': 'Nauczyc sie Pythona', 'status': True}, {'zadanie': 'Zrobic zakupy', 'status': False}]
